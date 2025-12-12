@@ -26,11 +26,11 @@ The following REQUIRED features are completed:
 
 The following REQUIRED files are included:
 
-- [ x] Included 📄 `brainstorming.md`, which contains:https://hackmd.io/@CNPGklUoTKSGifYrRhNMQQ/SkgjFs9lWe
+- [ x] Included 📄 `brainstorming.md`, which contains: https://hackmd.io/@CNPGklUoTKSGifYrRhNMQQ/SkgjFs9lWe/edit
   - [x ] Our initial brainstorming ideas (6+ ideas)
   - [ x] 5-category evaluation of our top 3 ideas
   - [x ] Final app idea chosen
-- [ x] Included 📄 `project_spec.md`, which contains:https://hackmd.io/@CNPGklUoTKSGifYrRhNMQQ/Byn9AXVxbx
+- [ x] Included 📄 `project_spec.md`, which contains: https://hackmd.io/@CNPGklUoTKSGifYrRhNMQQ/Byn9AXVxbx
   - [x ] App Overview: Description and evaluation
   - [ x] App Spec: User features, Chosen API(s), User Interactions
   - [ x] Wireframe image(s)
